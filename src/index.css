@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gerbil';
+  src: url('/fonts/gerbil.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/satoshi.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-gerbil: var(--gerbil);
+  --font-satoshi: var(--satoshi);
+}
+
+:root {
+  --text: #000000;
+  --text-h: #08060d;
+  --bg: #ffffff;
+  --bg-footer: #D7EEDD;
+  --border-footer: #000000;
+  --border: #B1B1B1;
+
+  --gerbil: 'Gerbil', sans-serif;
+  --satoshi: 'Satoshi', sans-serif;
+
+  font: 18px/145% var(--satoshi);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+}
+
+
+.heading-gerbil {
+  font-family: var(--gerbil);
+  font-size: 28px;
+  line-height: 46px;
+  text-align: center;
+}
