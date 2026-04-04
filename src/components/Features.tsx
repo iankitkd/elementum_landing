@@ -38,7 +38,7 @@ export default function Features() {
             <span>{"be better than "}</span>
             <HighlightedText text="today" />
           </div>
-          <div className="max-w-md mx-auto tracking-tight font-semibold text-sm sm:text-base leading-6 sm:leading-7">
+          <div className="max-w-md mx-auto lg:mx-0 lg:text-left tracking-tight font-semibold text-sm sm:text-base leading-6 sm:leading-7">
             {feature1.description}
           </div>
           <div className="flex items-center justify-center lg:justify-start gap-4 text-sm">
@@ -91,7 +91,7 @@ export default function Features() {
             <span>{"help you "}</span>
             <ScribbleText text="progress" />
           </div>
-          <div className="max-w-md mx-auto tracking-tight font-semibold text-sm sm:text-base leading-6 sm:leading-7">
+          <div className="max-w-md mx-auto lg:mx-0 lg:text-left tracking-tight font-semibold text-sm sm:text-base leading-6 sm:leading-7">
             {feature2.description}
           </div>
           <div className="flex items-center justify-center lg:justify-start gap-4 text-sm">
